@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حنين سعد حايس</title>
+<meta name="claude:search" content="الموقع الشخصي للروائية المصرية حنين سعد حايس، كاتبة الجريمة والرعب النفسي. صفحة ليلية بلون ماء البئر وورق ملفات التحقيق، فيها اسمها بخط قوطي حاد، وملف تعريفي كملف قضية، ورف أعمالها، وخريطة محققة لقرية الجُب وشخصيات رواية في قلب الجحيم، وأماكن الشراء والتواصل. بورتفوليو كاتبة، موقع مؤلف.">
+<style>
+/* VOICE  a young novelist with an investigator's mind: hushed, sharp, a little dangerous
+   IDEA   two materials: the night water of al-Jub's well, and the manila case file she keeps on it
+   PICTURE her name cut in Ruqaa, bleeding off the first screen, beside her book lit by a lantern
+   COLOUR well #0f1d22, deep #08141a, bone #ebe1cd, blood #c3242c, lantern #e8a13a, manila #dccba4
+   TYPE   Aref Ruqaa for names and titles, Noto Naskh Arabic for reading
+   LAYOUT laptop: name across the right two-thirds, lit book on the left; phone: name, book, then text */
+@font-face{font-family:Ruqaa;src:url(fonts/aref-ruqaa-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF;font-display:swap}
+@font-face{font-family:Ruqaa;src:url(fonts/aref-ruqaa-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF;font-display:swap}
+@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF;font-display:swap}
+@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF;font-display:swap}
+@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-latin-400-normal.woff2) format("woff2");font-weight:400;unicode-range:U+0000-00FF;font-display:swap}
+@font-face{font-family:Naskh;src:url(fonts/noto-naskh-arabic-latin-700-normal.woff2) format("woff2");font-weight:700;unicode-range:U+0000-00FF;font-display:swap}
+:root{color-scheme:dark;--well:#0f1d22;--deep:#08141a;--bone:#ebe1cd;--mute:#9fb0ad;--blood:#c3242c;--lamp:#e8a13a;--manila:#dccba4;--manila2:#cfbb8f;--ink:#2a1c12;--inkm:#5e4a37;--red:#9e1b21;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--well);color:var(--bone);font:18px/1.95 Naskh,"Noto Naskh Arabic","Times New Roman",serif;overflow-x:clip}
+h1,h2,h3{font-family:Ruqaa,Naskh,serif;font-weight:400;line-height:1.3;margin:0;letter-spacing:0;text-wrap:balance}
+h2{font-size:clamp(44px,6.4vw,84px)}
+h3{font-size:clamp(30px,3.4vw,40px)}
+p{margin:0 0 16px}
+a{color:inherit}
+img{max-width:100%;display:block}
+.pad{padding:clamp(64px,9vw,128px) max(6vw,18px)}
+.w{max-width:1200px;margin-inline:auto}
+.grain{position:relative;isolation:isolate}
+.grain::after{content:"";position:absolute;inset:0;background:var(--grain);opacity:.22;mix-blend-mode:overlay;pointer-events:none;z-index:-1}
+.paper{background:var(--manila);color:var(--ink)}
+.paper.grain::after{opacity:.35;mix-blend-mode:multiply}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 26px;font:700 17px/1 Naskh,serif;text-decoration:none;border:1.5px solid currentColor;border-radius:2px;color:var(--bone)}
+.btn.solid{background:var(--blood);border-color:var(--blood);color:#fff}
+.btn:hover{background:var(--bone);border-color:var(--bone);color:var(--deep)}
+a:focus-visible,.btn:focus-visible,button:focus-visible{outline:2px solid var(--lamp);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:14px max(6vw,18px);background:color-mix(in srgb,var(--deep) 86%,transparent);backdrop-filter:blur(10px)}
+.nav>a{display:flex;align-items:center;gap:10px;font:400 26px/1.3 Ruqaa,serif;text-decoration:none;color:var(--bone)}.nav>a img{width:38px;height:38px}
+.nav ul{display:flex;flex-wrap:wrap;gap:2px 26px;list-style:none;margin:0;padding:0}
+.nav li a{text-decoration:none;color:var(--mute);font-size:16px;padding:6px 0;display:inline-block;border-bottom:1px solid transparent}
+.nav li a:hover{color:var(--bone);border-color:var(--blood)}
+@media(max-width:640px){.nav ul{gap:0 16px}.nav li a{font-size:15px}}
+</style>
+<nav class="nav" aria-label="القائمة">
+  <a href="#top"><img src="img/mark.svg" alt="" width="38" height="38">حنين سعد حايس</a>
+  <ul>
+    <li><a href="#file">ملفها</a></li>
+    <li><a href="#works">أعمالها</a></li>
+    <li><a href="#jub">قرية الجُب</a></li>
+    <li><a href="#buy">اقتنِ الرواية</a></li>
+    <li><a href="#contact">تواصل</a></li>
+  </ul>
+</nav>
+
+<style>
+.hero{min-height:min(94svh,900px);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,64px);padding:clamp(40px,6vw,80px) max(6vw,18px) clamp(48px,6vw,80px);background:radial-gradient(ellipse 60% 70% at 22% 58%,#1d3036 0%,var(--well) 55%,var(--deep) 100%);overflow:hidden}
+.hero h1{font-size:clamp(80px,13vw,200px);line-height:1.12;color:var(--bone);margin-inline-end:-.04em}
+.hero h1 span{display:block;color:var(--blood)}
+.hero .line{font-size:clamp(19px,2vw,23px);color:var(--mute);max-width:30ch;margin:28px 0 30px}
+.hero .line b{color:var(--bone);font-weight:700}
+.acts{display:flex;flex-wrap:wrap;gap:14px}
+.lit{position:relative;justify-self:center;width:min(100%,380px);padding-bottom:28px}
+.lit::before{content:"";position:absolute;inset:-35% -45%;background:radial-gradient(closest-side at 50% 58%,rgba(232,161,58,.55),rgba(232,161,58,.14) 50%,transparent 100%);animation:flame 3.6s ease-in-out infinite;z-index:0}
+.lit img{position:relative;z-index:1;width:100%;transform:rotate(-4deg);box-shadow:0 2px 0 #ffffff14 inset,-24px 34px 60px #000d,0 0 0 1px #0006;border-radius:2px 5px 5px 2px}
+.lit::after{content:"";position:absolute;z-index:0;inset-inline:6%;bottom:0;height:28px;background:radial-gradient(ellipse,#000c,transparent 70%)}
+@keyframes flame{0%,100%{opacity:.85;transform:scale(1)}30%{opacity:.62}50%{opacity:1;transform:scale(1.04)}75%{opacity:.75}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:auto}.lit{width:min(58%,230px);grid-row:2}.hero .copy{display:contents}.hero h1{grid-row:1}.hero .line,.acts{grid-column:1}}
+</style>
+<header class="hero grain" id="top">
+  <div class="copy">
+    <h1>حنين<span>سعد حايس</span></h1>
+    <div>
+      <p class="line">روائية مصرية تكتب <b>الجريمة والرعب النفسي</b>، وتبحث عن الحقيقة في المكان الذي يخاف الجميع النظر إليه.</p>
+      <div class="acts"><a class="btn solid" href="#works">ابدأ من روايتها الأولى</a><a class="btn" href="#contact">راسلها</a></div>
+    </div>
+  </div>
+  <figure class="lit" style="margin:0"><img src="img/cover.jpg" alt="غلاف رواية في قلب الجحيم: بئر حجري، فانوس مضاء، وجمجمة، وغراب" width="502" height="760"></figure>
+</header>
+
+<style>
+.file{padding-top:clamp(80px,10vw,140px)}
+.folder{position:relative;background:var(--manila2);border-radius:0 0 6px 6px;padding:clamp(28px,4vw,56px);box-shadow:0 30px 60px -30px #4a3a2299}
+.tab{position:absolute;bottom:100%;inset-inline-start:0;background:var(--manila2);padding:12px 26px 6px;border-radius:8px 8px 0 0;font:700 16px/1.4 Naskh,serif;color:var(--inkm)}
+.sheet{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:clamp(28px,4vw,56px);background:#efe4c8;padding:clamp(24px,3.5vw,48px);box-shadow:0 1px 0 #fff8 inset,0 6px 14px #6b552f33}
+.mug{position:relative;align-self:start}
+.mug img{width:100%;aspect-ratio:1/1.08;object-fit:cover;filter:grayscale(1) contrast(1.15) brightness(1.05);border:8px solid #fff;box-shadow:0 8px 18px #3a2a1450;transform:rotate(-2deg)}
+.clip{position:absolute;top:-22px;inset-inline-end:28px;width:22px;height:70px;border:3px solid #8e8f93;border-radius:12px;transform:rotate(8deg)}
+.clip::after{content:"";position:absolute;inset:8px 3px 14px;border:3px solid #8e8f93;border-bottom:0;border-radius:8px 8px 0 0}
+.stamp{position:absolute;bottom:-14px;inset-inline-start:-10px;font:400 28px/1.2 Ruqaa,serif;color:var(--red);border:3px solid var(--red);padding:6px 14px 2px;transform:rotate(-9deg);opacity:.85;mix-blend-mode:multiply}
+.sheet h2{color:var(--ink);font-size:clamp(40px,5vw,64px);margin-bottom:22px}
+.facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 26px;margin:0 0 26px;font-size:17px}
+.facts dt{color:var(--inkm)}
+.facts dd{margin:0;color:var(--ink);font-weight:700;border-bottom:1px dashed #a8936a;padding-bottom:6px}
+.bio{max-width:64ch;color:#3a2a1c}
+.quote{margin:28px 0 0;padding:0;font:400 clamp(26px,3vw,36px)/1.6 Ruqaa,serif;color:var(--red);max-width:24ch}
+.trail{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;margin:56px 0 0;padding:34px 0 0}
+.trail::before{content:"";position:absolute;top:0;inset-inline:3%;height:30px;border-top:2px solid var(--red);border-radius:50%/100% 100% 0 0;opacity:.8}
+.trail li{position:relative;background:#f6efdc;padding:16px 18px 18px;box-shadow:0 6px 12px #5a462533;font-size:16px;line-height:1.7;color:#3a2a1c}
+.trail li::before{content:"";position:absolute;top:-34px;inset-inline-start:50%;width:2px;height:34px;background:var(--red)}
+.trail li::after{content:"";position:absolute;top:-6px;inset-inline-start:calc(50% - 6px);width:14px;height:14px;border-radius:50%;background:#2a1c12;box-shadow:0 2px 3px #0005}
+.trail li:nth-child(odd){transform:rotate(-1.4deg)}.trail li:nth-child(even){transform:rotate(1.2deg);margin-top:12px}
+.trail b{display:block;font:400 30px/1.1 Ruqaa,serif;color:var(--ink);margin-bottom:4px}
+@media(max-width:820px){.sheet{grid-template-columns:minmax(0,1fr)}.mug{max-width:230px}.trail{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:46px}.trail::before{display:none}}
+@media(max-width:460px){.facts{grid-template-columns:minmax(0,1fr);gap:0}.facts dt{margin-top:10px;font-size:15px}}
+</style>
+<section class="paper grain pad file" id="file">
+  <div class="w folder">
+    <div class="tab">ملف الكاتبة</div>
+    <div class="sheet">
+      <div class="mug"><span class="clip" aria-hidden="true"></span><img src="img/portrait.jpg" alt="صورة حنين سعد حايس" width="226" height="196"><span class="stamp" aria-hidden="true">سرّي</span></div>
+      <div>
+        <h2>من هي حنين؟</h2>
+        <dl class="facts">
+          <dt>الاسم</dt><dd>حنين سعد حايس</dd>
+          <dt>الجنسية</dt><dd>مصرية</dd>
+          <dt>تكتب</dt><dd>روايات الجريمة والتحقيق والرعب النفسي</dd>
+          <dt>مهتمة بـ</dt><dd>التحقيقات الجنائية، والطب الشرعي، والأدب النفسي</dd>
+          <dt>أول قضية</dt><dd>«في قلب الجحيم»، دار ملاذ، ٢٠٢٦</dd>
+        </dl>
+        <div class="bio">
+          <p>بدأ شغفها بالكتابة منذ سن صغيرة، حين وجدت في الكلمات طريقة لتقول أفكارها وتبني عوالمها الخاصة. تؤمن أن الكتابة ليست مجرد حروف، بل أبواب تُفتح نحو أسرار لم تُكتشف بعد.</p>
+          <p>«في قلب الجحيم» أولى أعمالها المنشورة، وهي البداية فقط: تطمح أن تترك بصمتها في عالم الأدب.</p>
+        </div>
+        <blockquote class="quote">«الكتابة الحقيقية هي تلك التي تجعلك تنسى أن العالم الحقيقي موجود»</blockquote>
+      </div>
+    </div>
+    <ol class="trail" aria-label="رحلة الرواية الأولى">
+      <li><b>٢٠٢٣</b>وُلدت الفكرة، وبدأ عام كامل من البحث والكتابة.</li>
+      <li><b>٢٠٢٤</b>اكتملت المخطوطة.</li>
+      <li><b>٢٠٢٥</b>التعاقد مع دار ملاذ للنشر والتوزيع.</li>
+      <li><b>يناير ٢٠٢٦</b>الرواية في معرض القاهرة الدولي للكتاب.</li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.works{background:linear-gradient(var(--deep),var(--well))}
+.works .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 40px;margin-bottom:clamp(36px,5vw,64px)}
+.works .head p{color:var(--mute);max-width:40ch;margin:0}
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,6vw,96px);align-items:center}
+.book+.book{margin-top:96px}
+.book .art{position:relative;max-width:420px;justify-self:center;width:100%}
+.book .art::before{content:"";position:absolute;inset:-12%;background:radial-gradient(closest-side,rgba(232,161,58,.3),transparent)}
+.book .art img{position:relative;width:100%;box-shadow:-20px 30px 50px #000c;border-radius:2px 5px 5px 2px}
+.book h3{font-size:clamp(52px,7vw,96px);color:var(--blood);line-height:1.25}
+.book .kind{color:var(--lamp);margin:14px 0 22px;font-size:18px}
+.book .blurb{font-size:19px;max-width:56ch;color:var(--bone)}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 18px;margin:30px 0 34px;padding:0;list-style:none;border-block:1px solid #ffffff1f}
+.spec li{padding:14px 0;font-size:15px;color:var(--mute)}
+.spec b{display:block;font-size:18px;color:var(--bone);white-space:nowrap}
+@media(max-width:820px){.book{grid-template-columns:minmax(0,1fr)}.book .art{max-width:280px}}
+</style>
+<section class="pad works grain" id="works">
+  <div class="w">
+    <div class="head"><h2>رفّ الروايات</h2><p>كل رواية قضية جديدة. هذه أولى القضايا التي فتحتها حنين.</p></div>
+    <div id="shelf"></div>
+  </div>
+</section>
+
+<style>
+.jub .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start;margin-top:clamp(32px,4vw,52px)}
+.jub h2{color:var(--ink)}
+.jub .lead{max-width:60ch;color:#3a2a1c;font-size:19px;margin-top:18px}
+.map{position:relative;background:#efe4c8;box-shadow:0 10px 24px #5a46253d;transform:rotate(-.8deg)}
+.map svg{display:block;width:100%;height:auto}
+.map svg text{font-family:Naskh,serif;font-size:19px;fill:var(--ink);paint-order:stroke;stroke:#efe4c8;stroke-width:6px;font-weight:700}
+.map svg text.s{font-size:15px;font-weight:400;fill:var(--inkm)}
+.map figcaption{padding:12px 18px 16px;font-size:15px;color:var(--inkm);border-top:1px dashed #b39f74}
+.suspects{display:grid;gap:14px}
+.card{position:relative;background:#f8f2e2;padding:16px 20px 18px;box-shadow:0 6px 14px #5a46253a;background-image:repeating-linear-gradient(transparent 0 33px,#c9d7df 33px 34px);background-position:0 46px}
+.card::before{content:"";position:absolute;top:-7px;inset-inline-start:22px;width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 2px 3px #0005}
+.card:nth-child(3n+1){transform:rotate(-.8deg)}.card:nth-child(3n+2){transform:rotate(.7deg)}
+.card .r{font-size:14px;color:var(--red);font-weight:700}
+.card h3{color:var(--ink);font-size:30px;margin:0 0 4px}
+.card p{margin:0;font-size:16px;line-height:1.7;color:#3a2a1c}
+.card.x{background:#2a1c12;color:var(--manila);background-image:none}
+.card.x h3{color:var(--manila)}.card.x p{color:#cdbb93}.card.x .r{color:var(--lamp)}
+.themes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:clamp(48px,6vw,80px);padding:28px 0 0;border-top:2px solid var(--ink);list-style:none}
+.themes b{display:block;font:400 28px/1.15 Ruqaa,serif;color:var(--ink);margin-bottom:6px}
+.themes span{font-size:16px;color:#4a3826}
+@media(max-width:900px){.jub .grid{grid-template-columns:minmax(0,1fr)}.themes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.themes{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="paper grain pad jub" id="jub">
+  <div class="w">
+    <h2>قرية لا يدخلها إلا الضالّون</h2>
+    <p class="lead">جرائم غامضة تهز قرية الجُب المعزولة: رموز منقوشة على الجدران، وهمس عن لعنة قديمة، وشجرة عملاقة يقال إنها تحرس الموت. حين يرفض كل المحققين القضية خوفًا، تتولاها سينين، المحققة التي لا تؤمن بالخرافات.</p>
+    <div class="grid">
+      <figure class="map" style="margin:0">
+        <svg viewBox="0 0 620 520" role="img" aria-labelledby="mapt"><title id="mapt">خريطة تقريبية لقرية الجُب كما رسمتها المحققة</title>
+          <g fill="none" stroke="#9e1b21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M40 150 L120 80 L170 110 L240 40 L320 100 L380 70 L470 120 L540 90 L600 140" stroke="#2a1c12"/>
+            <path d="M120 80 L135 100 M240 40 L255 66 L232 70 M380 70 L392 92" stroke="#2a1c12" stroke-width="1.6"/>
+            <path d="M262 112 q14 -16 28 0" stroke-width="3"/>
+            <path d="M80 200 C70 300 120 420 240 460 C380 500 520 450 560 330 C590 240 540 190 470 180" stroke-dasharray="2 9" stroke="#5e4a37"/>
+            <path d="M300 492 C300 440 310 400 318 330 C322 300 312 270 300 250" stroke-dasharray="10 8" stroke-width="2.6"/>
+            <path d="M300 250 C320 210 300 160 276 120" stroke-dasharray="4 8"/>
+            <circle cx="318" cy="300" r="54" stroke-width="2.6"/>
+            <circle cx="318" cy="300" r="62" stroke-width="1.2" opacity=".6"/>
+          </g>
+          <g fill="#2a1c12">
+            <path d="M318 316 c4 -22 -2 -40 -12 -52 c10 4 16 12 18 18 c6 -16 4 -30 -4 -40 c14 8 18 22 16 34 c8 -10 20 -16 34 -18 c-14 10 -24 26 -28 40 c-2 6 -4 12 -4 18z"/>
+            <rect x="282" y="476" width="8" height="30"/><rect x="312" y="476" width="8" height="30"/><path d="M276 478 q25 -22 50 0 v6 q-25 -18 -50 0z"/>
+            <path d="M440 232 h56 v-26 l-28 -18 l-28 18z"/><rect x="462" y="216" width="10" height="16" fill="#efe4c8"/>
+            <ellipse cx="244" cy="330" rx="15" ry="9" fill="none" stroke="#2a1c12" stroke-width="3"/><ellipse cx="244" cy="330" rx="7" ry="4"/>
+          </g>
+          <text x="318" y="384" text-anchor="middle">شجرة العهد</text>
+          <text x="318" y="404" text-anchor="middle" class="s">قلب القرية</text>
+          <text x="300" y="468" text-anchor="middle">البوابة الحجرية</text>
+          <text x="468" y="262" text-anchor="middle">دار العمدة محمود</text>
+          <text x="196" y="336" text-anchor="end">البئر</text>
+          <text x="276" y="30" text-anchor="middle">الجبل الأسود</text>
+          <text x="276" y="140" text-anchor="middle" class="s">كهف «مقبرة الأحياء»</text>
+        </svg>
+        <figcaption>رسم تقريبي لأماكن الرواية، للتعرّف على عالمها لا أكثر.</figcaption>
+      </figure>
+      <div>
+        <h3 style="color:var(--ink);margin-bottom:22px">لوحة المشتبه بهم</h3>
+        <div class="suspects" id="suspects"></div>
+      </div>
+    </div>
+    <ul class="themes">
+      <li><b>العدالة أم الانتقام؟</b><span>وهل تستحق الحقيقة ثمنها؟</span></li>
+      <li><b>الخوف والشجاعة</b><span>الجُبن هو العدو الحقيقي في القرية.</span></li>
+      <li><b>الحقيقة والخداع</b><span>ما نراه ليس دائمًا ما حدث.</span></li>
+      <li><b>الخرافة سلاحًا</b><span>حين يختبئ القاتل خلف خوف الناس.</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.buy{background:var(--deep)}
+.buy .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+.buy .note{color:var(--mute);margin-top:18px;max-width:36ch}
+.stores{list-style:none;margin:0;padding:0;border-top:1px solid #ffffff26}
+.stores a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:4px 20px;padding:22px 4px;border-bottom:1px solid #ffffff26;text-decoration:none}
+.stores a:hover b{color:var(--blood)}
+.stores b{font:400 clamp(30px,3.4vw,42px)/1.1 Ruqaa,serif;color:var(--bone)}
+.stores .p{font-size:20px;font-weight:700;color:var(--lamp);white-space:nowrap}
+.stores .p s{font-weight:400;font-size:15px;color:var(--mute);margin-inline-start:8px}
+.stores small{grid-column:1/-1;color:var(--mute);font-size:15px}
+@media(max-width:820px){.buy .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pad buy grain" id="buy">
+  <div class="w grid">
+    <div><h2>اقتنِ نسختك</h2><p class="note">متوفرة ورقيًّا عند المكتبات الإلكترونية. الأسعار كما تعرضها المتاجر وقد تتغيّر.</p></div>
+    <ul class="stores">
+      <li><a href="https://cdn.aseeralkotb.com/ar/books/%D9%81%D9%89-%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%AC%D8%AD%D9%8A%D9%85"><b>عصير الكتب</b><span class="p">١٥٣ ج.م<s>١٨٠ ج.م</s></span><small>اطلبها أونلاين مع التوصيل داخل مصر</small></a></li>
+      <li><a href="https://www.thebookhome.com/product/index/79374/%D9%81%D9%8A-%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%AC%D8%AD%D9%8A%D9%85"><b>بيت الكتب</b><span class="p">١٨٠ ج.م</span><small>اطلبها أونلاين</small></a></li>
+      <li><a href="https://www.goodreads.com/book/show/268750828"><b>Goodreads</b><span class="p">قيّمها</span><small>أضفها إلى رفّك واكتب رأيك بعد القراءة</small></a></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.contact{background:radial-gradient(ellipse 70% 90% at 80% 100%,#3a1012 0%,var(--well) 60%)}
+.contact h2{font-size:clamp(52px,8vw,120px);color:var(--bone);max-width:12ch}
+.contact .mail{display:inline-block;margin:30px 0 40px;font-size:clamp(22px,3.2vw,40px);font-weight:700;color:var(--lamp);text-decoration:none;border-bottom:2px solid var(--blood);direction:ltr;overflow-wrap:anywhere}
+.contact .mail:hover{color:var(--bone)}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-top:1px solid #ffffff26;padding-top:24px}
+.links span{display:block;font-size:15px;color:var(--mute)}
+.links a,.links b{font-size:18px;font-weight:700;color:var(--bone);text-decoration:none;direction:ltr;display:inline-block;overflow-wrap:anywhere}
+.links a:hover{color:var(--lamp)}
+@media(max-width:700px){.links{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pad contact grain" id="contact">
+  <div class="w">
+    <h2>لديك سؤال؟ دعوة؟ قضية؟</h2>
+    <p style="color:var(--mute);max-width:46ch;margin-top:18px">للقرّاء، والصحافة، وحفلات التوقيع والفعاليات، تقرأ حنين رسائلها بنفسها.</p>
+    <a class="mail" href="mailto:haneansaad15@gmail.com">haneansaad15@gmail.com</a>
+    <div class="links">
+      <div><span>فيسبوك</span><a href="https://www.facebook.com/hanean.hayes">hanean.hayes</a></div>
+      <div><span>إنستجرام</span><a href="https://www.instagram.com/hanean_saad_hayes">@hanean_saad_hayes</a></div>
+      <div><span>الناشر: دار ملاذ للنشر والتوزيع</span><b>malaz.publishing@gmail.com</b></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:26px max(6vw,18px);background:var(--deep);color:var(--mute);font-size:15px}
+footer b{font:400 26px/1 Ruqaa,serif;color:var(--bone)}
+</style>
+<footer><b style="display:flex;align-items:center;gap:10px"><img src="img/mark.svg" alt="" width="34" height="34">حنين سعد حايس</b><span>جميع الحقوق محفوظة ٢٠٢٦</span></footer>
+
+<script>
+{
+  const books=[{
+    title:"في قلب الجحيم",kind:"رواية جريمة ورعب نفسي",cover:"img/cover.jpg",
+    blurb:"في قريةٍ معزولة، حيث تترسّخ الخرافات في العقول، وحيث تختفي الأرواح كأن الأرض تبتلعها، يجد سينين وسيف نفسيهما أمام لغزٍ يأبى الانكشاف. كل خطوة تقودهما إلى شبكة أعقد من الأسرار، وكل دليل يفتح بابًا لمجهول أكثر ظلمة. فهل هي اللعنة التي تطاردهما، أم أن هناك من يحرّك الخيوط من الظل؟",
+    spec:[["الناشر","دار ملاذ"],["الطبعة الأولى","٢٠٢٦"],["الصفحات","٢٥١"],["الترقيم الدولي","978-977-8252-54-0"]],
+    links:[["#buy","اقتنِ الرواية",1],["https://www.goodreads.com/book/show/268750828","صفحتها على Goodreads",0]]
+  }];
+  document.getElementById('shelf').innerHTML=books.map(b=>`
+    <article class="book">
+      <div class="art"><img src="${b.cover}" alt="غلاف ${b.title}" width="502" height="760" loading="lazy"></div>
+      <div>
+        <h3>${b.title}</h3>
+        <p class="kind">${b.kind}</p>
+        <p class="blurb">${b.blurb}</p>
+        <ul class="spec">${b.spec.map(([k,v])=>`<li>${k}<b dir="auto">${v}</b></li>`).join('')}</ul>
+        <div class="acts">${b.links.map(([h,t,s])=>`<a class="btn${s?' solid':''}" href="${h}">${t}</a>`).join('')}</div>
+      </div>
+    </article>`).join('');
+
+  const people=[
+    ["المحققة الرئيسية","سينين","تُرسلها وحدة خاصة لكشف اختفاء الفتيات عند البئر. تحليلية وعنيدة، لكن البئر سيختبر حدودها."],
+    ["المحقق المساعد","سيف","مساعدها الوفيّ. هادئ ودقيق، يلتقط التفاصيل التي يفوتها الآخرون."],
+    ["حارس الأسرار","الشيخ سالم","يحرس أسرار شجرة العهد منذ عقود، وتحذيراته تخفي حقيقة مرعبة."],
+    ["عمدة القرية","العمدة محمود","يرفض الكلام أمام الناس ويطلب لقاء سينين وحدها. يعرف أكثر مما يعترف."]
+  ];
+  document.getElementById('suspects').innerHTML=people.map(([r,n,d])=>`<article class="card"><div class="r">${r}</div><h3>${n}</h3><p>${d}</p></article>`).join('')+
+    `<article class="card x"><div class="r">ظلّ خفي</div><h3>القاتل</h3><p>يعيش بين أهل القرية، ويتخذ من أسطورة اللعنة ستارًا لجرائمه. ومعه شخصية أخرى لن نكشفها هنا.</p></article>`;
+}
+</script>
+</body>
+</html>
